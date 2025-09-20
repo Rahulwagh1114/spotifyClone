@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web-Player:Music for everyone</title>
+     <link rel="icon" href="logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="outerBox">
+        <div class="navBar">
+            <img id="logoBlack"src="SpotifyLogo.png">
+            <div class="iconDiv">
+            <i class="fa-solid fa-house iconHome"></i>
+
+            <div class="serchBox">
+           <i class="fa-regular fa-magnifying-glass"></i>
+            <input class="input1" type="search" placeholder="What do you want to play ?">
+            </div>
+            
+            <p class="premium">Premium support Download</p>
+
+            <div class="btn3">
+            <button class="myBtn1"><i class="fa-regular fa-circle-down"></i> Install App</button>
+            <button class="myBtn2">Sign up</button>
+            <button class="myBtn3">Log in</button>
+            </div>
+            </div>
+        </div>
+
+
+        <div class="library">
+            <div class="lbName">
+                 <h3>Your Library</h3>
+                 <i>+</i>
+            </div>
+           
+          <div class="libraryDivs">
+            <div class="lb1Div">
+                <p class="playName">Create your first playlist</p>
+                <p class="playData">it's easy,we'll help you</p>
+                <button class="playBtn">Create playlist</button>
+            </div>
+            <div class="lb2Div">
+                 <p class="playName">Let's find some podcasts to follow </p>
+                <p class="playData">We'll keep you updated on new episodes</p>
+                <button class="playBtn">Browse podcasts</button>
+            </div>
+          </div>
+          
+         
+          <pre class="preFirst">Legal   Safety&Privacy center   Privacy policy   cookies</pre>
+          <pre class="preSecond">About Ads     Accessibility</pre>
+          <p class="cook">Cookies</p>
+           <button class="earthBtn"><i class="fa-solid fa-globe"></i> English</button>
+        </div>
+
+
+        <div class="songs">
+            
+        <h1 class="heading">Recently Played</h1>
+        <div class="carts">
+            <div class="cart" type="button" data-song="Lyrical___Saiyaara_Title_Song___Ahaan,_Aneet___Tanishk_Bagchi,_Faheem_Abdullah,_Arslan__Irshad_Kamil(256k).mp3">
+                <img src="card2img.jpeg">
+                <h3>Pal Pal</h3>
+                <p>Afusic, AliSoomroMusic</p>
+            </div>
+             <div class="cart" type="button" data-song="Admirin__You__Official_Video__Karan_Aujla___Ikky___Making_Memories___Latest_Punjabi_Songs_2023(256k).mp3">
+                <img src="card3img.jpeg">
+                <h3>Pal Pal</h3>
+                <p>Afusic, AliSoomroMusic</p>
+            </div>
+             <div class="cart" type="button" data-song="Monica_-_Lyric_Video__COOLIE___Superstar_Rajinikanth___Sun_Pictures___Lokesh___Anirudh___Pooja_Hegde(256k).mp3">
+                <img src="card4img.jpeg">
+                <h3>Pal Pal</h3>
+                <p>Afusic, AliSoomroMusic</p>
+            </div>
+            </div>
+
+
+
+              <h1 class="heading">Trending Songs</h1>
+            <div class="carts">
+            <div class="cart" type="button" data-song="Lyrical___Saiyaara_Title_Song___Ahaan,_Aneet___Tanishk_Bagchi,_Faheem_Abdullah,_Arslan__Irshad_Kamil(256k).mp3">
+                <img src="card2img.jpeg">
+                <h3>Pal Pal</h3>
+                <p>Afusic, AliSoomroMusic</p>
+            </div>
+            <div class="cart" type="button" data-song="Haule_Haule_-_Full_Song___Rab_Ne_Bana_Di_Jodi___Shah_Rukh_Khan___Anushka_Sharma___Sukhwinder_Singh(256k).mp3">
+                <img src="card1img.jpeg">
+                <h3>Pal Pal</h3>
+                <p>Afusic, AliSoomroMusic</p>
+            </div>
+            <div class="cart" type="button" data-song="Monica_-_Lyric_Video__COOLIE___Superstar_Rajinikanth___Sun_Pictures___Lokesh___Anirudh___Pooja_Hegde(256k).mp3">
+                <img src="card4img.jpeg">
+                <h3>Pal Pal</h3>
+                <p>Afusic, AliSoomroMusic</p>
+            </div>
+            <div class="cart" type="button" data-song="Naina___Crew___Diljit_Dosanjh,_Ft._Badshah___Tabu,_Kareena_Kapoor_Khan,_Kriti_Sanon___Raj_Ranjodh(256k).mp3">
+                <img src="card6img.jpeg">
+                <h3>Pal Pal</h3>
+                <p>Afusic, AliSoomroMusic</p>
+            </div>
+            <div class="cart" type="button" data-song="Afghan_Jalebi__Ya_Baba__FULL_VIDEO_Song___Phantom___Saif_Ali_Khan_Katrina_Kaif_Pritam_Asrar_T-Series(256k).mp3">
+                <img src="card3img.jpeg">
+                <h3>Pal Pal</h3>
+                <p>Afusic, AliSoomroMusic</p>
+            </div>
+            <div class="cart" type="button" data-song="Jhol___Coke_Studio_Pakistan___Season_15___Maanu_x_Annural_Khalid(256k).mp3">
+                <img src="card5img.jpeg">
+                <h3>Pal Pal</h3>
+                <p>Afusic, AliSoomroMusic</p>
+            </div>
+
+            </div>
+  <audio id="audioPlayer" controls style="display:none;"></audio>
+        </div>
+        <div class="player">
+         <div class="currentSong">
+            <div class="album">
+                <img  class="albumCard"src="card2img.jpeg" alt="">
+                <p class="albumTitle">Daylight</p><br>
+                <p class="albumData">David Kushner</p>
+                
+                
+                <img class="albumIcons"src="album_icon1.png" alt="">
+                <img class="albumIcons "src="album_icon2.png">
+                
+            </div>
+         </div>
+
+         <div class="playBar">
+            <div class="playImages">
+            <img src="player_icon1.png">
+             <img src="player_icon2.png">
+              <img id="playSong" src="player_icon3.png">
+               <img src="player_icon4.png">
+               <img src="player_icon5.png">
+               </div>
+               <div class="playBackBar">
+                <label for="">00:00 </label>
+               <input class="progressBar" type="range" min="0" max="100" value="0">
+               <label for=""> 00:00</label>
+               </div>
+         </div>
+
+         <div class="volumBar">
+           <div class="volumIcons">
+               <img  class="icon1"src="controls_icon1.png">
+                <!-- <img  class="icon1" src="controls_icon2.png"> -->
+                 <img src="controls_icon3.png">
+                  <img src="controls_icon4.png">
+                   <img class="icon1" src="controls_icon5.png">
+                   <input class="volumRange"type="range" min="0" max="100">
+           </div>    
+        </div>
+        </div>
+    </div>
+
+    
+    <script src="app.js"></script>
+</body>
+</html>

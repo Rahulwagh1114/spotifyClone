@@ -1,0 +1,436 @@
+*{
+    margin:0;
+    padding:0;
+    font-family: "Montserrat", sans-serif;
+     /* overflow: hidden; */
+     background-color: black;
+     color:white;
+    
+}
+.navBar{
+    height: 4.5rem;
+    width:100%;
+    background-color:black;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    z-index: 1;
+   
+}
+.outerBox{
+    /* display: flex; */
+    height: 100vh;
+}
+
+#logoBlack{
+    background-color: white;
+    height:45px;
+    width:45px;
+    margin-left: 1.3rem;
+    border-radius: 50%;
+}
+.iconDiv{
+    height: 55px;
+    width: 55px;
+    border-radius: 50%;
+ background-color: #1f1f1f;;
+    margin-left: 2rem;
+
+}
+.iconHome{
+    font-size: 30px;
+    margin-left: 10px;
+    margin-top: 8px;
+    color: white;
+    background-color: #1f1f1f;
+    opacity: 0.7;
+}
+.iconHome:hover{
+    opacity: 1;
+}
+.serchBox{
+       margin-left: 100px;
+       display: inline-block;
+        background-color: #1f1f1f;
+        color: white;
+       
+      
+}
+.serchBox input{
+    padding: 16px 60px 16px 50px;
+    position: absolute;
+    top:5px;
+      background-color: #1f1f1f;
+        color: white;
+    font-size: 18px;
+    border:none;
+     border-radius: 35px;
+}
+.serchIcon{
+    position:relative;
+    left:38px;
+    z-index: 1;
+    top: -25px;
+    margin-left: 10px;
+     font-size: 25px;
+     
+}
+.premium{
+    position:absolute;
+    left:700px;
+    top:17px;
+    font-size: 22px;
+    font-weight: bold; 
+     background-color: black;
+        color: white;
+        opacity:0.7;
+
+}
+.premium:hover{
+    opacity:1;
+}
+.btn3{
+    display: flex;
+    position: absolute;
+    right:20px;
+    top:10px;
+      background-color: black;
+        color: white;
+    
+}
+.btn3 button{
+    margin-right: 25px;
+    padding:15px 25px 15px 25px;
+    border:none;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    background-color: #1f1f1f;
+        color: white;
+        opacity: 0.7;
+}
+.myBtn1:hover{
+    opacity:1;
+   
+}
+.myBtn2:hover{
+    opacity:1;
+  
+}
+.myBtn3:hover{
+    opacity:1;
+    
+}
+
+.library{
+    overflow: hidden;
+    position: fixed;
+    top:80px;
+    height: calc(100vh - 100px);
+    width:500px;
+    z-index: 1;
+     background-color: #1f1f1f;
+        color: white;
+}
+.libraryDivs{
+overflow-x: hidden;
+overflow-y: scroll;
+scrollbar-width: none; 
+  margin-top: 10px;
+    height:200px;
+    width:470px;
+    scrollbar-width: thin;
+  scrollbar-color: #444 black;
+    
+}
+
+.lb1Div{
+    margin-top: 10px;
+    height:150px;
+    width:440px;
+      background-color: #1f1f1f;
+        color: white; ;    /* #1f1f1f */
+    margin:13px;
+     border-radius: 10px;
+    position: relative;
+    left:2px;
+}
+.lb2Div{
+    margin-top: 10px;
+    height:150px;
+    width:440px;
+     background-color: #1f1f1f;
+        color: white; ;
+    margin:13px;
+    position: relative;
+    left:2px;
+border-radius: 10px;
+}
+.lbName{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+      background-color: #1f1f1f;
+        color: white;
+}
+
+.lbName h3{
+    font-size: 21px;
+  margin-top: 20px;
+  margin-left: 25px;
+    background-color: #1f1f1f;
+        color: white;
+
+}
+.lbName i{
+  margin-top: 15px; 
+  font-size: 35px;  
+  margin-right: 25px;
+    background-color: #1f1f1f;
+        color: white;
+}
+ 
+.playName{
+    font-size: 20px;
+    font-weight: bold;
+    margin-left: 25px;
+    padding-top: 15px;
+      background-color: #1f1f1f;
+        color: white;
+}
+.playData{
+    font-size: 18px;
+    margin-left: 25px;
+     margin-top:15px;
+     opacity: 0.9;
+       background-color: #1f1f1f;
+        color: white;
+
+}
+.playBtn{
+    padding: 11px 19px 11px 19px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border:none;
+    border-radius: 30px;
+    margin-left: 23px;
+     margin-top: 10px;
+
+}
+.preFirst { 
+    margin-top: 40px;
+    margin-left: 20px;
+    opacity:0.7;
+      background-color: #1f1f1f;
+        color: white;
+}
+ .preSecond{ 
+    margin-top: 20px;
+    margin-left: 20px;
+    opacity: 0.7;
+      background-color: #1f1f1f;
+        color: white;
+ }
+ .cook{
+     margin-top: 15px;
+    margin-left: 20px;
+      background-color: #1f1f1f;
+        color: white;
+        opacity: 0.8;
+ }
+ .cook:hover{
+    opacity: 1;
+    text-decoration: underline;
+ }
+ .earthBtn{
+    padding:10px 23px 10px 23px;
+    font-size: 18px;
+    font-weight: bold;
+    border:none;
+    border-radius: 30px;
+    margin-left: 30px;
+    margin-top: 50px;
+ }
+
+ .songs{
+     overflow-x: hidden;
+     overflow-y: scroll;
+    margin-left: 510px;
+    height: calc(100vh - 50px);
+    flex:1;
+    background-color: black;
+      position: relative;
+ }
+ .carts{
+     display: flex;
+     flex-wrap: wrap;
+    position: relative;
+    top:80px;
+        background-color: #1f1f1f;
+        color: white;
+
+ }
+ .cart{
+    margin-top: 25px;
+    margin-bottom: 25px;
+     background-color: #1f1f1f;
+        color: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-left: 10px;
+ }
+ .cart img{
+   height: 220px;
+   border-radius: 10px;
+ }
+ .cart h3{
+    padding: 5px;
+      background-color: #1f1f1f;
+        color: white;
+ }
+  .cart p{
+     padding: 5px;
+      background-color: #1f1f1f;
+        color: white;
+ }
+ .heading{
+     position: relative;
+    top:80px;
+    padding-left:20px ;
+    padding-top: 10px;
+      background-color: #1f1f1f;
+        color: white;
+    
+ }
+
+ .cart:hover{
+    background-color: #444;
+ }
+.player{
+  width:100%;
+  height: 80px;
+  background-color: black;
+  position: fixed;     /* hamesha niche chipka rahe */
+  bottom: 0;
+  left: 0;
+ display: flex;
+  z-index: 1;
+}
+
+.currentSong{
+  width: 25%;
+ 
+}
+.album{
+ display: flex;
+ justify-content: center;
+ align-items: start;
+}
+.albumCard{
+   height:75px;
+   width:85px;
+   
+
+}
+.album .albumTitle{
+  font-size: 22px;
+  font-weight: bold;
+  margin: 15px;
+}
+.album .albumData{
+  font-size:20px;
+  position: absolute;
+  margin-left:30px;
+  top:45px;
+  opacity: 0.7;
+}
+
+.albumIcons{
+  /* position: relative; */
+  /* left:30px; */
+  margin-left:10px ;
+  width:35px;
+}
+
+
+.playBar{
+  width:50%;
+
+}
+.volumBar{
+  width:25%;
+}
+.volumIcons{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 8px;
+}
+.volumIcons img{
+  width:35px;
+  margin-left: 10px;
+  opacity: 0.6;
+}
+.icon1{
+  width:45px !important;
+}
+.playBar img{
+  width:25px;
+  margin: 10px;
+  opacity: 0.7;
+
+  
+}
+.playImages{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+ #playSong{
+width:40px !important;
+opacity: 1;
+}
+.playBackBar{
+ display: flex;
+ justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.progressBar{
+  width:70%;
+  appearance: none;
+  background-color: transparent;
+    cursor: pointer;
+}
+.progressBar::-webkit-slider-runnable-track{
+  background-color: white;
+  height: 5px;
+  border-radius: 100px;
+}
+.progressBar::-webkit-slider-thumb{
+ appearance: none;
+ height: 1.1rem;
+ width:1.1rem;
+ background-color:#1bd760;
+ border-radius: 50%;
+ margin-top: -5px;
+}
+
+.volumRange{
+appearance: none;
+}
+
+.volumRange::-webkit-slider-runnable-track{
+  height:5px;
+  background-color: white;
+  border-radius: 100px;
+}
+.volumRange::-webkit-slider-thumb{
+  appearance: none;
+  height:16px;
+  width:16px;
+  border-radius: 50%;
+   margin-top: -5px;
+  background-color: rgb(242, 3, 3);
+}
